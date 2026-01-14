@@ -1,0 +1,158 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap');
+
+:root {
+    --primary: #B78D65; /* Warna Coklat Kayu */
+    --secondary: #2C2C2C; /* Warna Hitam/Abu Gelap */
+    --light: #F5F5F5;
+    --white: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    color: #666;
+    background-color: white;
+}
+
+/* --- 1. TOP BAR (Baris paling atas) --- */
+.top-bar {
+    background-color: var(--light);
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+.top-info span {
+    margin-right: 20px;
+}
+
+.top-socials a {
+    margin-left: 10px;
+    color: var(--secondary);
+    text-decoration: none;
+}
+
+/* --- 2. NAVBAR (Logo & Menu) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background: rgb(255, 255, 255);
+    height: 80px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--primary);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.btn-quote {
+    background-color: var(--primary);
+    color: white;
+    padding: 28px 30px; /* Padding besar agar penuh seperti di gambar */
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-right: -50px; /* Trik agar nempel ke kanan */
+}
+
+
+
+/* --- 3. HERO SECTION (Gambar Besar) --- */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1601055903647-87e122de8147?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80'); /* Gambar Tukang Kayu */
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; /* Posisi di tengah seperti gambar */
+    text-align: center;
+    color: white;
+}
+
+.hero-subtitle {
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-family: 'Roboto', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    margin: 10px 0 20px;
+    line-height: 1.2;
+}
+
+.hero-desc {
+    font-size: 18px;
+    max-width: 700px;
+    margin-bottom: 40px;
+    color: #ddd;
+}
+
+/* Tombol di Hero */
+.hero-btns {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 15px 35px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+    border: 2px solid var(--primary);
+}
+
+.btn-light {
+    background-color: white;
+    color: var(--secondary);
+    border: 2px solid white;
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    border-color: white;
+}
